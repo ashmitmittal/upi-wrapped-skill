@@ -1,0 +1,388 @@
+{
+ "rameshkumar": {
+  "raw": [
+   "RAMESH KUMAR"
+  ],
+  "count": 175,
+  "total": 3630,
+  "name": "Ramesh Tea Stall",
+  "category": "Local vendors",
+  "type": "vendor",
+  "guess": false,
+  "why": "large or repeated amounts to a person's name"
+ },
+ "karanmehta": {
+  "raw": [
+   "Karan Mehta"
+  ],
+  "count": 12,
+  "total": 108000,
+  "name": "Karan Mehta",
+  "category": "People",
+  "type": "person",
+  "guess": false,
+  "why": "money both ways"
+ },
+ "rapido": {
+  "raw": [
+   "Rapido"
+  ],
+  "count": 39,
+  "total": 5972,
+  "name": "Rapido",
+  "category": "Travel",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "rapido.bike"
+ },
+ "blinkit": {
+  "raw": [
+   "Blinkit"
+  ],
+  "count": 51,
+  "total": 14110,
+  "name": "Blinkit",
+  "category": "Groceries",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "blinkit.com"
+ },
+ "swiggy": {
+  "raw": [
+   "SWIGGY"
+  ],
+  "count": 71,
+  "total": 23637,
+  "name": "Swiggy",
+  "category": "Food delivery",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "swiggy.com"
+ },
+ "jioprepaidrecharges": {
+  "raw": [
+   "Jio Prepaid Recharges"
+  ],
+  "count": 12,
+  "total": 4188,
+  "name": "Jio",
+  "category": "Bills & subscriptions",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "jio.com"
+ },
+ "netflix": {
+  "raw": [
+   "Netflix"
+  ],
+  "count": 12,
+  "total": 2388,
+  "name": "Netflix",
+  "category": "Bills & subscriptions",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "netflix.com"
+ },
+ "shreeganeshbhojnalaya": {
+  "raw": [
+   "SHREE GANESH BHOJNALAYA"
+  ],
+  "count": 108,
+  "total": 10010,
+  "name": "Shree Ganesh Bhojnalaya",
+  "category": "Eating out",
+  "type": "shop",
+  "guess": false,
+  "why": "keyword in the name"
+ },
+ "bundltechnologiespvtltd": {
+  "raw": [
+   "Bundl Technologies pvt Ltd"
+  ],
+  "count": 27,
+  "total": 10389,
+  "name": "Swiggy",
+  "category": "Food delivery",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "swiggy.com"
+ },
+ "riyahdfc": {
+  "raw": [
+   "RIYA HDFC"
+  ],
+  "count": 4,
+  "total": 14000,
+  "name": "You",
+  "category": "Self transfer",
+  "type": "self",
+  "guess": false,
+  "why": "name matches the account holder"
+ },
+ "shreebalajifuelstation": {
+  "raw": [
+   "SHREE BALAJI FUEL STATION"
+  ],
+  "count": 12,
+  "total": 9300,
+  "name": "Shree Balaji Fuel Station",
+  "category": "Fuel & vehicle",
+  "type": "shop",
+  "guess": false,
+  "why": "keyword in the name"
+ },
+ "zomato": {
+  "raw": [
+   "Zomato"
+  ],
+  "count": 15,
+  "total": 3966,
+  "name": "Zomato",
+  "category": "Food delivery",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "zomato.com"
+ },
+ "zepto": {
+  "raw": [
+   "Zepto"
+  ],
+  "count": 42,
+  "total": 10738,
+  "name": "Zepto",
+  "category": "Groceries",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "zeptonow.com"
+ },
+ "zeptomarketplaceprivatelimited": {
+  "raw": [
+   "ZEPTO MARKETPLACE PRIVATE LIMITED"
+  ],
+  "count": 36,
+  "total": 9309,
+  "name": "Zepto",
+  "category": "Groceries",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "zeptonow.com"
+ },
+ "nehaverma": {
+  "raw": [
+   "Neha Verma"
+  ],
+  "count": 6,
+  "total": 6000,
+  "name": "Neha Verma",
+  "category": "People",
+  "type": "person",
+  "guess": false,
+  "why": "money both ways"
+ },
+ "irctcwebupi": {
+  "raw": [
+   "IRCTC Web UPI"
+  ],
+  "count": 6,
+  "total": 8058,
+  "name": "IRCTC",
+  "category": "Travel",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "irctc.co.in",
+  "tile": {
+   "bg": "#1d3f8f",
+   "fg": "#ffffff",
+   "txt": "IR"
+  }
+ },
+ "uberindiasystemsprivatelimited": {
+  "raw": [
+   "UBER INDIA SYSTEMS PRIVATE LIMITED"
+  ],
+  "count": 26,
+  "total": 4006,
+  "name": "Uber",
+  "category": "Travel",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "uber.com"
+ },
+ "sunitadevi": {
+  "raw": [
+   "SUNITA DEVI"
+  ],
+  "count": 42,
+  "total": 3150,
+  "name": "Sunita Vegetables",
+  "category": "Groceries",
+  "type": "vendor",
+  "guess": false,
+  "why": "large or repeated amounts to a person's name"
+ },
+ "amazonindia": {
+  "raw": [
+   "Amazon India"
+  ],
+  "count": 3,
+  "total": 4555,
+  "name": "Amazon",
+  "category": "Shopping",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "amazon.in"
+ },
+ "zomatoltd": {
+  "raw": [
+   "ZOMATO LTD"
+  ],
+  "count": 24,
+  "total": 7423,
+  "name": "Zomato",
+  "category": "Food delivery",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "zomato.com"
+ },
+ "thebiryanihouse": {
+  "raw": [
+   "THE BIRYANI HOUSE"
+  ],
+  "count": 7,
+  "total": 5474,
+  "name": "The Biryani House",
+  "category": "Eating out",
+  "type": "shop",
+  "guess": false,
+  "why": "keyword in the name"
+ },
+ "momojunction": {
+  "raw": [
+   "MOMO JUNCTION"
+  ],
+  "count": 1,
+  "total": 502,
+  "name": "Momo Junction",
+  "category": "Eating out",
+  "type": "shop",
+  "guess": false,
+  "why": "small or one-off payment to a person's name"
+ },
+ "chaayos": {
+  "raw": [
+   "CHAAYOS"
+  ],
+  "count": 8,
+  "total": 6989,
+  "name": "Chaayos",
+  "category": "Eating out",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "chaayos.com"
+ },
+ "citycarepharmacy": {
+  "raw": [
+   "CITY CARE PHARMACY"
+  ],
+  "count": 1,
+  "total": 430,
+  "name": "City Care Pharmacy",
+  "category": "Care & health",
+  "type": "shop",
+  "guess": false,
+  "why": "keyword in the name"
+ },
+ "bookmyshow": {
+  "raw": [
+   "BookMyShow"
+  ],
+  "count": 2,
+  "total": 1400,
+  "name": "BookMyShow",
+  "category": "Entertainment",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "bookmyshow.com"
+ },
+ "thirdwavecoffee": {
+  "raw": [
+   "Third Wave Coffee"
+  ],
+  "count": 3,
+  "total": 2482,
+  "name": "Third Wave Coffee",
+  "category": "Eating out",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "thirdwavecoffeeroasters.com"
+ },
+ "myntradesigns": {
+  "raw": [
+   "Myntra Designs"
+  ],
+  "count": 1,
+  "total": 2293,
+  "name": "Myntra",
+  "category": "Shopping",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "myntra.com"
+ },
+ "flipkartpayments": {
+  "raw": [
+   "Flipkart Payments"
+  ],
+  "count": 1,
+  "total": 1711,
+  "name": "Flipkart",
+  "category": "Shopping",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "flipkart.com"
+ },
+ "decathlonsportsindiaprivatelimited": {
+  "raw": [
+   "DECATHLON SPORTS INDIA PRIVATE LIMITED"
+  ],
+  "count": 1,
+  "total": 6499,
+  "name": "Decathlon",
+  "category": "Shopping",
+  "type": "shop",
+  "guess": false,
+  "why": "known brand",
+  "domain": "decathlon.in"
+ },
+ "adityarao": {
+  "raw": [
+   "Aditya Rao"
+  ],
+  "count": 0,
+  "total": 0,
+  "received": 8,
+  "received_total": 2950,
+  "name": "Aditya Rao",
+  "category": "People",
+  "type": "person",
+  "guess": false,
+  "why": "only sent you money"
+ }
+}

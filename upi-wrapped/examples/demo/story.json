@@ -1,0 +1,81 @@
+{
+ "lines": {
+  "payments": {
+   "nice": "That is a payment on 301 of 364 days.",
+   "savage": "Your thumb has worked harder this year than the rest of you."
+  },
+  "money-out": {
+   "nice": "About ₹447 a day at shops, apps and vendors.",
+   "savage": "10,841 cutting chais worth of money. The stall was right there to buy."
+  },
+  "top-apps": {
+   "nice": "Most visited: Swiggy, 98 times.",
+   "savage": "98 Swiggy orders. The delivery partner knows which bell works."
+  },
+  "food-delivery": {
+   "nice": "₹45,415 on food brought to your door.",
+   "savage": "137 orders. Your gas cylinder is enjoying a long holiday."
+  },
+  "categories": {
+   "nice": "137 payments, ₹45,415 in total.",
+   "savage": "Food delivery: ₹45,415. The pan is still in its box."
+  },
+  "late-nights": {
+   "nice": "Your latest: 1:53 AM to Zomato.",
+   "savage": "1:53 AM, Zomato. Nothing wise is ordered at that hour."
+  },
+  "your-week": {
+   "nice": "₹36,433 went out on Sundays alone.",
+   "savage": "₹36,433 on Sundays. Monday to Wednesday together managed ₹59,067."
+  },
+  "biggest-buy": {
+   "nice": "Your biggest spending day was 15 Oct: ₹8,251.",
+   "savage": "₹6,499 at Decathlon. The gear is still waiting for its first outing."
+  },
+  "streak": {
+   "nice": "Only 63 days all year had no payment.",
+   "savage": "Your longest relationship is with a QR code."
+  },
+  "bill": {
+   "nice": "Every rupee matches the total printed on your statement.",
+   "savage": "Every rupee checked. There is no escaping this bill."
+  }
+ },
+ "type": {
+  "savage": {
+   "title": "Kitchen <em>Tourist</em>",
+   "line": "137 orders in. Your stove thinks you moved out."
+  }
+ },
+ "months": [
+  {
+   "month": "Mar",
+   "title": "Zepto March",
+   "fact": "Groceries in ten minutes, daily",
+   "brand": "Zepto"
+  },
+  {
+   "month": "Jul",
+   "title": "Swiggy Season",
+   "fact": "Monsoon means ordering in",
+   "brand": "Swiggy"
+  },
+  {
+   "month": "Aug",
+   "title": "Still Ordering In",
+   "fact": "The rain was only an excuse",
+   "brand": "Swiggy"
+  },
+  {
+   "month": "Oct",
+   "title": "Gear Up October",
+   "fact": "₹6,499 at Decathlon",
+   "brand": "Decathlon"
+  }
+ ],
+ "notes": {
+  "Food delivery": "The stove would like a word.",
+  "Local vendors": "175 cups at one tea stall.",
+  "Eating out": "Weekends are for other people's kitchens."
+ }
+}

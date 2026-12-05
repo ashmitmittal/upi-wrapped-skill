@@ -1,0 +1,688 @@
+{
+ "categories": [
+  "Groceries",
+  "Food delivery",
+  "Eating out",
+  "Fuel & vehicle",
+  "Travel",
+  "Shopping",
+  "Bills & subscriptions",
+  "Personal care",
+  "Care & health",
+  "Entertainment",
+  "Local vendors",
+  "Unsorted"
+ ],
+ "sensitive": [
+  "Care & health",
+  "Loans & EMI",
+  "Gambling",
+  "Donations"
+ ],
+ "brands": [
+  {
+   "match": "zepto",
+   "name": "Zepto",
+   "category": "Groceries",
+   "domain": "zeptonow.com"
+  },
+  {
+   "match": "swiggyinstamart|instamart",
+   "name": "Swiggy Instamart",
+   "category": "Groceries",
+   "domain": "swiggy.com"
+  },
+  {
+   "match": "blinkit|blinkcommerce|grofers",
+   "name": "Blinkit",
+   "category": "Groceries",
+   "domain": "blinkit.com"
+  },
+  {
+   "match": "amazonpaygroceries|amazonfresh|amazonnow",
+   "name": "Amazon Groceries",
+   "category": "Groceries",
+   "domain": "amazon.in"
+  },
+  {
+   "match": "bigbasket|innovativeretail|supermarketgrocery",
+   "name": "BigBasket",
+   "category": "Groceries",
+   "domain": "bigbasket.com"
+  },
+  {
+   "match": "countrydelight",
+   "name": "Country Delight",
+   "category": "Groceries",
+   "domain": "countrydelight.in"
+  },
+  {
+   "match": "dmart|avenuesupermart",
+   "name": "DMart",
+   "category": "Groceries",
+   "domain": "dmart.in"
+  },
+  {
+   "match": "jiomart|reliancesmart|reliancefresh|relianceretail",
+   "name": "JioMart",
+   "category": "Groceries",
+   "domain": "jiomart.com"
+  },
+  {
+   "match": "milkbasket",
+   "name": "Milkbasket",
+   "category": "Groceries",
+   "domain": "milkbasket.com"
+  },
+  {
+   "match": "licious",
+   "name": "Licious",
+   "category": "Groceries",
+   "domain": "licious.in"
+  },
+  {
+   "match": "dunzo",
+   "name": "Dunzo",
+   "category": "Groceries",
+   "domain": "dunzo.com"
+  },
+  {
+   "match": "motherdairy",
+   "name": "Mother Dairy",
+   "category": "Groceries",
+   "domain": "motherdairy.com"
+  },
+  {
+   "match": "^amul$|amuldairy|gcmmf",
+   "name": "Amul",
+   "category": "Groceries",
+   "domain": "amul.com"
+  },
+  {
+   "match": "zomato|eternallimited",
+   "name": "Zomato",
+   "category": "Food delivery",
+   "domain": "zomato.com"
+  },
+  {
+   "match": "swiggy|bundltechnologies",
+   "name": "Swiggy",
+   "category": "Food delivery",
+   "domain": "swiggy.com"
+  },
+  {
+   "match": "eatclub|boxeight",
+   "name": "EatClub",
+   "category": "Food delivery",
+   "domain": "eatclub.in",
+   "tile": {
+    "bg": "#ff3f6c",
+    "fg": "#ffffff",
+    "txt": "EC"
+   }
+  },
+  {
+   "match": "^swish|justswish",
+   "name": "Swish",
+   "category": "Food delivery",
+   "domain": "justswish.in"
+  },
+  {
+   "match": "^bistro$|bistrobyblinkit",
+   "name": "Bistro",
+   "category": "Food delivery",
+   "tile": {
+    "bg": "#1f1f1f",
+    "fg": "#f8cb46",
+    "txt": "Bi"
+   }
+  },
+  {
+   "match": "eatsure|rebelfoods|faasos|behrouz",
+   "name": "EatSure",
+   "category": "Food delivery",
+   "domain": "eatsure.com"
+  },
+  {
+   "match": "magicpin",
+   "name": "magicpin",
+   "category": "Food delivery",
+   "domain": "magicpin.in"
+  },
+  {
+   "match": "burgerking",
+   "name": "Burger King",
+   "category": "Eating out",
+   "domain": "burgerking.in"
+  },
+  {
+   "match": "mcdonald|hardcastle|connaughtplazarest",
+   "name": "McDonald's",
+   "category": "Eating out",
+   "domain": "mcdonaldsindia.com"
+  },
+  {
+   "match": "dominos|jubilantfood",
+   "name": "Domino's",
+   "category": "Eating out",
+   "domain": "dominos.co.in"
+  },
+  {
+   "match": "^kfc|devyaniinternational|sapphirefoods",
+   "name": "KFC",
+   "category": "Eating out",
+   "domain": "kfc.co.in"
+  },
+  {
+   "match": "starbucks",
+   "name": "Starbucks",
+   "category": "Eating out",
+   "domain": "starbucks.in"
+  },
+  {
+   "match": "haldiram",
+   "name": "Haldiram's",
+   "category": "Eating out",
+   "domain": "haldirams.com"
+  },
+  {
+   "match": "thirdwave",
+   "name": "Third Wave Coffee",
+   "category": "Eating out",
+   "domain": "thirdwavecoffeeroasters.com"
+  },
+  {
+   "match": "bluetokai",
+   "name": "Blue Tokai",
+   "category": "Eating out",
+   "domain": "bluetokaicoffee.com"
+  },
+  {
+   "match": "chaayos",
+   "name": "Chaayos",
+   "category": "Eating out",
+   "domain": "chaayos.com"
+  },
+  {
+   "match": "chaipoint",
+   "name": "Chai Point",
+   "category": "Eating out",
+   "domain": "chaipoint.com"
+  },
+  {
+   "match": "^subway",
+   "name": "Subway",
+   "category": "Eating out",
+   "domain": "subway.com"
+  },
+  {
+   "match": "pizzahut",
+   "name": "Pizza Hut",
+   "category": "Eating out",
+   "domain": "pizzahut.co.in"
+  },
+  {
+   "match": "wowmomo",
+   "name": "Wow! Momo",
+   "category": "Eating out",
+   "domain": "wowmomo.com"
+  },
+  {
+   "match": "^barista",
+   "name": "Barista",
+   "category": "Eating out",
+   "domain": "barista.co.in"
+  },
+  {
+   "match": "munchmart",
+   "name": "Munchmart",
+   "category": "Eating out",
+   "tile": {
+    "bg": "#2f7d32",
+    "fg": "#ffffff",
+    "txt": "M"
+   }
+  },
+  {
+   "match": "indianoil|iocl",
+   "name": "Indian Oil",
+   "category": "Fuel & vehicle",
+   "domain": "iocl.com"
+  },
+  {
+   "match": "bharatpetroleum|bpcl",
+   "name": "Bharat Petroleum",
+   "category": "Fuel & vehicle",
+   "domain": "bharatpetroleum.in"
+  },
+  {
+   "match": "hindustanpetroleum|hpcl",
+   "name": "HP Petrol",
+   "category": "Fuel & vehicle",
+   "domain": "hindustanpetroleum.com"
+  },
+  {
+   "match": "shellindia|shellpetrol",
+   "name": "Shell",
+   "category": "Fuel & vehicle",
+   "domain": "shell.in"
+  },
+  {
+   "match": "fastag|^netc",
+   "name": "FASTag",
+   "category": "Fuel & vehicle"
+  },
+  {
+   "match": "irctc",
+   "name": "IRCTC",
+   "category": "Travel",
+   "domain": "irctc.co.in",
+   "tile": {
+    "bg": "#1d3f8f",
+    "fg": "#ffffff",
+    "txt": "IR"
+   }
+  },
+  {
+   "match": "redbus|ibibo",
+   "name": "redBus",
+   "category": "Travel",
+   "domain": "redbus.in",
+   "tile": {
+    "bg": "#d84e55",
+    "fg": "#ffffff",
+    "txt": "rB"
+   }
+  },
+  {
+   "match": "^uber",
+   "name": "Uber",
+   "category": "Travel",
+   "domain": "uber.com"
+  },
+  {
+   "match": "olacabs|anitechnologies|^ola$|^olamoney",
+   "name": "Ola",
+   "category": "Travel",
+   "domain": "olacabs.com"
+  },
+  {
+   "match": "rapido|roppen",
+   "name": "Rapido",
+   "category": "Travel",
+   "domain": "rapido.bike"
+  },
+  {
+   "match": "makemytrip",
+   "name": "MakeMyTrip",
+   "category": "Travel",
+   "domain": "makemytrip.com"
+  },
+  {
+   "match": "goibibo",
+   "name": "Goibibo",
+   "category": "Travel",
+   "domain": "goibibo.com"
+  },
+  {
+   "match": "indigo|interglobe",
+   "name": "IndiGo",
+   "category": "Travel",
+   "domain": "goindigo.in"
+  },
+  {
+   "match": "ixigo",
+   "name": "ixigo",
+   "category": "Travel",
+   "domain": "ixigo.com"
+  },
+  {
+   "match": "dmrc|delhimetro|metrorail|nmrc",
+   "name": "Metro",
+   "category": "Travel",
+   "domain": "delhimetrorail.com"
+  },
+  {
+   "match": "blusmart",
+   "name": "BluSmart",
+   "category": "Travel",
+   "domain": "blu-smart.com"
+  },
+  {
+   "match": "airindia",
+   "name": "Air India",
+   "category": "Travel",
+   "domain": "airindia.com"
+  },
+  {
+   "match": "namma|yatri",
+   "name": "Namma Yatri",
+   "category": "Travel",
+   "domain": "nammayatri.in"
+  },
+  {
+   "match": "amazonpay$|amazonindia|amazonseller|^amazon",
+   "name": "Amazon",
+   "category": "Shopping",
+   "domain": "amazon.in"
+  },
+  {
+   "match": "flipkart",
+   "name": "Flipkart",
+   "category": "Shopping",
+   "domain": "flipkart.com"
+  },
+  {
+   "match": "meesho",
+   "name": "Meesho",
+   "category": "Shopping",
+   "domain": "meesho.com"
+  },
+  {
+   "match": "myntra",
+   "name": "Myntra",
+   "category": "Shopping",
+   "domain": "myntra.com"
+  },
+  {
+   "match": "^ajio",
+   "name": "AJIO",
+   "category": "Shopping",
+   "domain": "ajio.com"
+  },
+  {
+   "match": "nykaa",
+   "name": "Nykaa",
+   "category": "Shopping",
+   "domain": "nykaa.com"
+  },
+  {
+   "match": "croma|infinitiretail",
+   "name": "Croma",
+   "category": "Shopping",
+   "domain": "croma.com"
+  },
+  {
+   "match": "reliancedigital",
+   "name": "Reliance Digital",
+   "category": "Shopping",
+   "domain": "reliancedigital.in"
+  },
+  {
+   "match": "decathlon",
+   "name": "Decathlon",
+   "category": "Shopping",
+   "domain": "decathlon.in"
+  },
+  {
+   "match": "^ikea",
+   "name": "IKEA",
+   "category": "Shopping",
+   "domain": "ikea.com"
+  },
+  {
+   "match": "tatacliq",
+   "name": "Tata CLiQ",
+   "category": "Shopping",
+   "domain": "tatacliq.com"
+  },
+  {
+   "match": "lenskart",
+   "name": "Lenskart",
+   "category": "Shopping",
+   "domain": "lenskart.com"
+  },
+  {
+   "match": "zudio|westside|trentlimited",
+   "name": "Zudio",
+   "category": "Shopping",
+   "domain": "zudio.com"
+  },
+  {
+   "match": "firstcry",
+   "name": "FirstCry",
+   "category": "Shopping",
+   "domain": "firstcry.com"
+  },
+  {
+   "match": "jioprepaid|jiorecharge|reliancejio|^jio",
+   "name": "Jio",
+   "category": "Bills & subscriptions",
+   "domain": "jio.com"
+  },
+  {
+   "match": "airtel",
+   "name": "Airtel",
+   "category": "Bills & subscriptions",
+   "domain": "airtel.in"
+  },
+  {
+   "match": "vodafone|^vi$|viprepaid",
+   "name": "Vi",
+   "category": "Bills & subscriptions",
+   "domain": "myvi.in"
+  },
+  {
+   "match": "bsnl",
+   "name": "BSNL",
+   "category": "Bills & subscriptions",
+   "domain": "bsnl.co.in"
+  },
+  {
+   "match": "netflix",
+   "name": "Netflix",
+   "category": "Bills & subscriptions",
+   "domain": "netflix.com"
+  },
+  {
+   "match": "spotify",
+   "name": "Spotify",
+   "category": "Bills & subscriptions",
+   "domain": "spotify.com"
+  },
+  {
+   "match": "primevideo",
+   "name": "Prime Video",
+   "category": "Bills & subscriptions",
+   "domain": "primevideo.com"
+  },
+  {
+   "match": "hotstar|jiostar|jiohotstar",
+   "name": "JioHotstar",
+   "category": "Bills & subscriptions",
+   "domain": "hotstar.com"
+  },
+  {
+   "match": "youtube|googleplay|googleindia",
+   "name": "Google",
+   "category": "Bills & subscriptions",
+   "domain": "google.com"
+  },
+  {
+   "match": "^apple",
+   "name": "Apple",
+   "category": "Bills & subscriptions",
+   "domain": "apple.com"
+  },
+  {
+   "match": "elevenlabs",
+   "name": "ElevenLabs",
+   "category": "Bills & subscriptions",
+   "domain": "elevenlabs.io"
+  },
+  {
+   "match": "openai|chatgpt",
+   "name": "ChatGPT",
+   "category": "Bills & subscriptions",
+   "domain": "openai.com"
+  },
+  {
+   "match": "anthropic|claude",
+   "name": "Claude",
+   "category": "Bills & subscriptions",
+   "domain": "claude.ai"
+  },
+  {
+   "match": "linkedin",
+   "name": "LinkedIn",
+   "category": "Bills & subscriptions",
+   "domain": "linkedin.com"
+  },
+  {
+   "match": "awsindia|amazonwebservices",
+   "name": "AWS",
+   "category": "Bills & subscriptions",
+   "domain": "aws.amazon.com"
+  },
+  {
+   "match": "tatapower|bses|adanielectric|electricity|msedcl|uppcl|dhbvn",
+   "name": "Electricity",
+   "category": "Bills & subscriptions"
+  },
+  {
+   "match": "indraprasthagas|^igl|mahanagargas",
+   "name": "Piped gas",
+   "category": "Bills & subscriptions"
+  },
+  {
+   "match": "actfibernet|excitel|hathway|jiofiber",
+   "name": "Broadband",
+   "category": "Bills & subscriptions"
+  },
+  {
+   "match": "^cred$|^credclub|dreamplug",
+   "name": "CRED",
+   "category": "Bills & subscriptions",
+   "domain": "cred.club"
+  },
+  {
+   "match": "urbanclap|urbancompany",
+   "name": "Urban Company",
+   "category": "Personal care",
+   "domain": "urbancompany.com"
+  },
+  {
+   "match": "apollopharmacy|apollo247",
+   "name": "Apollo Pharmacy",
+   "category": "Care & health",
+   "domain": "apollopharmacy.in"
+  },
+  {
+   "match": "pharmeasy",
+   "name": "PharmEasy",
+   "category": "Care & health",
+   "domain": "pharmeasy.in"
+  },
+  {
+   "match": "tata1mg|1mg",
+   "name": "Tata 1mg",
+   "category": "Care & health",
+   "domain": "1mg.com"
+  },
+  {
+   "match": "netmeds",
+   "name": "Netmeds",
+   "category": "Care & health",
+   "domain": "netmeds.com"
+  },
+  {
+   "match": "cultfit|curefit",
+   "name": "Cult.fit",
+   "category": "Personal care",
+   "domain": "cult.fit"
+  },
+  {
+   "match": "practo",
+   "name": "Practo",
+   "category": "Care & health",
+   "domain": "practo.com"
+  },
+  {
+   "match": "bookmyshow|bigtree",
+   "name": "BookMyShow",
+   "category": "Entertainment",
+   "domain": "bookmyshow.com"
+  },
+  {
+   "match": "pvr|inox",
+   "name": "PVR INOX",
+   "category": "Entertainment",
+   "domain": "pvrcinemas.com"
+  },
+  {
+   "match": "^district|zomatodistrict",
+   "name": "District",
+   "category": "Entertainment",
+   "domain": "district.in"
+  },
+  {
+   "match": "dream11",
+   "name": "Dream11",
+   "category": "Entertainment",
+   "domain": "dream11.com"
+  },
+  {
+   "match": "^steam$|valvecorp",
+   "name": "Steam",
+   "category": "Entertainment",
+   "domain": "store.steampowered.com"
+  }
+ ],
+ "keywords": [
+  {
+   "match": "fuel|petrol|filling|servicestation|motors$|tyres|autoworks|servicecenter|servicecentre|parking",
+   "category": "Fuel & vehicle"
+  },
+  {
+   "match": "dhaba|restaurant|cafe|coffee|foods?$|foodsand|sweets|bakery|kitchen|biryani|chaat|bhojnalaya|confectionery|icecream|juice|pizza|burger|momos|canteen|caterers|foodjunction|paranthe",
+   "category": "Eating out"
+  },
+  {
+   "match": "salon|parlour|barber|beauty|unisex",
+   "category": "Personal care"
+  },
+  {
+   "match": "pharmacy|medical|medicos|chemist|clinic|hospital|diagnostic|dental|opticals?$",
+   "category": "Care & health"
+  },
+  {
+   "match": "kirana|supermart|supermarket|superstore|generalstore|provision|dairy|grocery|groceries|vegetable|fruits|mart$|martllp|store$|retails?$|essentials",
+   "category": "Groceries"
+  },
+  {
+   "match": "travels$|tours|airlines|railway",
+   "category": "Travel"
+  },
+  {
+   "match": "fashion|garments|textile|footwear|electronics|mobiles$|jewellers|hardware|furniture|emporium",
+   "category": "Shopping"
+  },
+  {
+   "match": "recharge|broadband|electricity|insurance|subscription|telecom",
+   "category": "Bills & subscriptions"
+  },
+  {
+   "match": "cinemas?$|multiplex|gaming|bowling",
+   "category": "Entertainment"
+  }
+ ],
+ "constants": {
+  "chaiPrice": 15,
+  "smallLimit": 50,
+  "smallLimit2": 100
+ },
+ "touchy_words": [
+  "pharmacy",
+  "medicine",
+  "medical",
+  "hospital",
+  "clinic",
+  "doctor",
+  "loan",
+  "emi",
+  "debt",
+  "gambling",
+  "betting",
+  "donation"
+ ]
+}
