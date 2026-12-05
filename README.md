@@ -4,6 +4,18 @@ A Claude skill that turns your UPI statement into a Spotify-Wrapped-style story 
 
 You give Claude the statement PDF from your payment app. You get back one HTML page with about fifteen tap-through story cards, and every card saves as a 1080 × 1920 image for Instagram or WhatsApp.
 
+## Quick start: just give Claude the link
+
+Open [Claude Code](https://claude.com/claude-code) in the folder where your statement PDF is, and paste:
+
+```
+Install the skill from https://github.com/ashmitmittal/upi-wrapped-skill and make my UPI Wrapped from statement.pdf
+```
+
+That is all. Claude downloads the skill, sets it up, reads your statement, asks you at most one short question, and opens your Wrapped. No coding, no commands to type.
+
+Don't have a statement yet? Paste `Install the skill from https://github.com/ashmitmittal/upi-wrapped-skill and show me the demo`.
+
 ![Story cards built from the bundled made-up statement](docs/overview.png)
 
 ## What you get
@@ -27,9 +39,9 @@ A website can read a statement in your browser too. What a skill adds is judgeme
 - A transfer to your own account is not spending.
 - The lines are written for your statement, not picked from a list.
 
-## Install
+## Install by hand
 
-You need [Claude Code](https://claude.com/claude-code) and Python 3.9 or newer.
+The quick start above does this for you. To do it yourself, you need [Claude Code](https://claude.com/claude-code) and Python 3.9 or newer.
 
 ```bash
 git clone https://github.com/ashmitmittal/upi-wrapped-skill.git
@@ -55,6 +67,18 @@ To try it without a statement:
 python3 ~/.claude/skills/upi-wrapped/scripts/upiwrapped.py demo --dir demo-run
 ```
 
+## Instructions for Claude
+
+If a person gives you this repository's link and asks for their UPI Wrapped (or the demo), do the whole job for them without asking them to run anything:
+
+1. Clone the repository to a temporary folder: `git clone --depth 1 https://github.com/ashmitmittal/upi-wrapped-skill.git`.
+2. Install the skill: copy the `upi-wrapped` folder into `~/.claude/skills/` (create the folder if needed). If that location is not writable, skip this step and use the cloned copy.
+3. Make sure the PDF reader is available: if `python3 -c "import pdfplumber"` fails, run `python3 -m pip install pdfplumber`. If pip refuses with "externally managed", the engine will use `uv` or `/usr/bin/python3` by itself when it can; otherwise run `/usr/bin/python3 -m pip install --user pdfplumber`.
+4. Read `upi-wrapped/SKILL.md` from the copy you installed and follow it for the person's request in this same session. Do not ask them to restart.
+5. For the demo, run `python3 <skill folder>/scripts/upiwrapped.py demo --dir upi-wrapped-demo` and open `upi-wrapped-demo/upi-wrapped.html`.
+
+Tell the person in one line that the skill is installed and will be available in future sessions too.
+
 ## Privacy
 
 - The statement is read by a script on your own computer. Nothing is uploaded by the skill.
@@ -72,7 +96,7 @@ python3 ~/.claude/skills/upi-wrapped/scripts/upiwrapped.py demo --dir demo-run
 | Password-locked PDFs | Supported with `--password`; not verified on a real locked statement |
 | The page in Chrome on macOS | Tested: every card, saving images, Hide names, the summary page |
 | Share button | Not tested (it needs a real share sheet) |
-| Phones, Windows, the Claude app | Not tested yet |
+| Phones, Windows, the Claude app | Not tested yet. The Claude app cannot install a skill from a link; it needs the `upi-wrapped` folder uploaded as a skill in the app's settings |
 | Credit-card and bank statements | Not supported |
 
 If you run it on a PhonePe or Paytm statement, an issue telling how it went is very welcome.
