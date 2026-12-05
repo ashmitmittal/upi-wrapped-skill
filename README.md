@@ -96,6 +96,7 @@ Tell the person in one line that the skill is installed and will be available in
 | Password-locked PDFs | Supported with `--password`; not verified on a real locked statement |
 | The page in Chrome on macOS | Tested: every card, saving images, Hide names, the summary page |
 | Share button | Not tested (it needs a real share sheet) |
+| Installing from the link in Claude Code | Tested |
 | Phones, Windows, the Claude app | Not tested yet. The Claude app cannot install a skill from a link; it needs the `upi-wrapped` folder uploaded as a skill in the app's settings |
 | Credit-card and bank statements | Not supported |
 
